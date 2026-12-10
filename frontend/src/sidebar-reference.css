@@ -1,0 +1,66 @@
+/* Compact sidebar: reference canvas 195 x 736. */
+body:has(.reference-sidebar){--side:195px}
+.dashboard-shell{margin-left:195px}
+.reference-sidebar{position:fixed;display:flex;width:195px;height:100dvh;padding:0;border:0;background:radial-gradient(ellipse at bottom right,#330c1266,transparent 46%),#080d12}
+.reference-sidebar .logo-link{position:absolute;left:15px;top:8px;width:170px;height:65px;margin:0}
+.reference-sidebar .logo{width:170px;height:65px;margin:0;object-fit:contain}
+.reference-sidebar nav{grid-template-columns:minmax(0,1fr);position:absolute;top:92px;left:6px;right:7px;display:grid;gap:5px;margin:0}
+.reference-sidebar nav button{height:34px;min-height:34px;padding:0 13px;gap:18px;border-radius:6px;font-size:12px;font-weight:400;line-height:16px;color:#8e9fb2;text-transform:none}
+.reference-sidebar nav button svg{width:19px;height:19px;stroke-width:1.8;flex:none}
+.reference-sidebar nav button.active{background:linear-gradient(110deg,#d7121d,#581e28);color:white;box-shadow:inset 0 1px #ffffff08}
+.reference-sidebar nav button span{display:inline}
+.reference-sidebar .reference-brand{display:block;position:absolute;left:17px;bottom:40px;font-size:10px;line-height:14px;letter-spacing:2px;font-weight:400;color:#8593a7}
+.reference-sidebar .reference-brand strong{color:#ff2934}
+.reference-sidebar .logout{position:absolute;right:8px;bottom:7px;height:25px;min-height:25px;padding:3px 8px;margin:0;gap:6px;font-size:11px;background:#260809;color:#dce3ed;border-radius:4px}
+.reference-sidebar .logout svg{width:17px;height:17px}
+.reference-sidebar .logout span{display:inline}
+@media(max-height:560px){.reference-sidebar{overflow-y:auto}.reference-sidebar nav{position:relative;top:auto;left:auto;right:auto;margin:92px 7px 0 6px}.reference-sidebar .reference-brand{position:relative;left:auto;bottom:auto;margin:30px 17px 12px}.reference-sidebar .logout{position:relative;right:auto;bottom:auto;margin:0 8px 7px auto}}
+@media(max-width:650px){body:has(.reference-sidebar){--side:60px}.reference-sidebar{width:60px}.dashboard-shell{margin-left:60px}.reference-sidebar .logo-link,.reference-sidebar .logo{width:52px;height:42px}.reference-sidebar .logo-link{left:4px}.reference-sidebar nav{top:72px;left:4px;right:4px}.reference-sidebar nav button{padding:0 16px}.reference-sidebar nav button span,.reference-sidebar .reference-brand,.reference-sidebar .logout span{display:none}}
+
+.sidebar {
+  isolation: isolate;
+  background: radial-gradient(ellipse at 106% 100%, #371016 0%, #171015 35%, transparent 65%), #080d12;
+}
+
+.sidebar::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  bottom: 68px;
+  width: min(201px, 100%);
+  height: 217px;
+  background: linear-gradient(135deg, transparent 48%, #230d1670),
+    url('/dashboard/gear.png') left center / 201px 217px no-repeat;
+  opacity: .9;
+  pointer-events: none;
+}
+
+.sidebar .logo-link {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  overflow: hidden;
+  background: transparent;
+}
+
+.sidebar .logo {
+  width: 92%;
+  height: auto;
+  margin: 0;
+}
+
+@media (max-height: 560px) {
+  .sidebar::before {
+    opacity: .45;
+  }
+}
+
+@media (max-height: 560px) and (max-width: 650px) {
+  .reference-sidebar nav {
+    top: auto;
+    left: auto;
+    right: auto;
+    margin: 72px 4px 0;
+  }
+}

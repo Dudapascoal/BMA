@@ -1,0 +1,147 @@
+@media (prefers-reduced-motion: no-preference) {
+  .access-visual {
+    animation: bma-page-enter 460ms cubic-bezier(.25, .55, .3, 1);
+  }
+
+  .overview-categories,
+  .charts .donut-layout,
+  .admin-settings-form,
+  .admin-settings-info,
+  .access-intro,
+  .access-panel :is(.access-login, .user-form) {
+    animation: bma-content-enter 550ms cubic-bezier(.25, .55, .3, 1);
+  }
+
+  .overview-track i {
+    transform-origin: left center;
+    animation: bma-bar-enter 720ms cubic-bezier(.25, .55, .3, 1);
+    transition: width 510ms cubic-bezier(.25, .55, .3, 1);
+  }
+
+  .charts .bar {
+    transform-origin: center bottom;
+    animation: bma-column-enter 720ms cubic-bezier(.25, .55, .3, 1);
+    transition: height 510ms cubic-bezier(.25, .55, .3, 1);
+  }
+
+  dialog[open] {
+    animation: bma-dialog-enter 340ms cubic-bezier(.25, .55, .3, 1);
+  }
+
+  dialog[open]::backdrop,
+  #toast {
+    animation: bma-fade-in 260ms ease-out;
+  }
+
+  .reference-sidebar nav button {
+    transition: color 210ms ease, background-color 210ms ease, box-shadow 210ms ease;
+  }
+
+  .reference-sidebar nav button svg {
+    transition: transform 220ms ease-out;
+  }
+
+  .reference-sidebar nav button:not(:disabled):is(:hover, :focus-visible) svg {
+    transform: translateX(2px);
+  }
+
+  :is(.workspace, .topbar, .access-screen, dialog) :is(.primary, .secondary, .icon-button, .admin-edit, .plan-edit) {
+    transition: filter 210ms ease, border-color 210ms ease, background-color 210ms ease, transform 120ms ease;
+  }
+
+  :is(.workspace, .topbar, .access-screen, dialog) :is(.primary, .secondary, .icon-button, .admin-edit, .plan-edit):not(:disabled):hover {
+    filter: brightness(1.12);
+  }
+
+  :is(.workspace, .topbar, .access-screen, dialog) :is(.primary, .secondary, .icon-button, .admin-edit, .plan-edit):not(:disabled):active {
+    transform: translateY(1px);
+  }
+
+  :is(.workspace, .access-screen, dialog) :is(input, select, textarea, .materials-filter, .materials-search, .admin-search, .plan-search) {
+    transition: border-color 210ms ease, background-color 210ms ease, box-shadow 210ms ease;
+  }
+
+  .workspace tbody tr {
+    transition: background-color 210ms ease;
+  }
+
+  .workspace tbody tr:hover {
+    background-color: #192939;
+  }
+
+  .reference-sidebar nav button:not(.active):not(:disabled):is(:hover, :focus-visible) {
+    background-color: #192331;
+    color: #eef4fc;
+    box-shadow: inset 2px 0 #e55768;
+  }
+
+  .workspace :is(.card-metric, .overview-slow-value, .overview-slow-stat) {
+    transition: border-color 320ms ease-out, box-shadow 320ms ease-out;
+  }
+
+  .workspace :is(.card-metric, .overview-slow-value, .overview-slow-stat):hover {
+    border-color: #426079;
+    box-shadow: inset 0 0 24px #4d7ea015;
+  }
+
+  .workspace :is(.metric-icon, .overview-icon),
+  .top-actions .icon-button > svg {
+    transition: transform 320ms cubic-bezier(.25, .55, .3, 1);
+  }
+
+  .workspace :is(.card-metric:hover .metric-icon, .overview-slow-value:hover .overview-icon),
+  .top-actions .icon-button:is(:hover, :focus-visible) > svg {
+    transform: scale(1.09);
+  }
+
+  .workspace :is(.overview-link, .overview-slow-link) > svg {
+    transition: transform 280ms cubic-bezier(.25, .55, .3, 1);
+  }
+
+  .workspace :is(.overview-link, .overview-slow-link):is(:hover, :focus-visible) > svg {
+    transform: translateX(3px);
+  }
+
+  .workspace tbody tr:focus-within {
+    background-color: #192939;
+  }
+
+  .kpi-switch button,
+  .access-modes button,
+  .admin-settings-nav button {
+    transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease;
+  }
+
+  .kpi-bar span {
+    transition: height 190ms cubic-bezier(.2, .72, .3, 1);
+  }
+}
+
+@keyframes bma-page-enter {
+  from { opacity: .72; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bma-dialog-enter {
+  from { opacity: 0; transform: translateY(5px) scale(.987); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes bma-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes bma-bar-enter {
+  from { transform: scaleX(.2); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes bma-content-enter {
+  from { opacity: .8; transform: translateY(4px); }
+  to { opacity: 1; }
+}
+@keyframes bma-column-enter {
+  from { transform: scaleY(.2); }
+  to { transform: scaleY(1); }
+}

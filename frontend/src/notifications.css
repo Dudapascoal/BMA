@@ -1,0 +1,99 @@
+dialog.notification-dialog {
+  --notification-red: #ff394d;
+  width: min(510px, calc(100% - 28px));
+  padding: clamp(18px, 5vw, 30px);
+  border: 1px solid #a73543;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at top left, #730b19, transparent 65%), #0e1720;
+  color: #f1f5fa;
+  box-shadow: 0 24px 72px #02050bd9, 0 0 40px #ff243840, inset 0 1px #ff667755;
+}
+
+dialog.notification-dialog::backdrop {
+  background: #05090ebd;
+  backdrop-filter: blur(5px);
+}
+
+.notification-dialog h2 {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 0 44px 20px 0;
+  font-size: clamp(20px, 5vw, 27px);
+  letter-spacing: -.025em;
+}
+
+.notification-symbol {
+  display: grid;
+  flex: 0 0 46px;
+  height: 46px;
+  place-items: center;
+  border: 1px solid var(--notification-red);
+  border-radius: 13px;
+  background: linear-gradient(145deg, #791025, #390d18);
+  color: #ffd3d8;
+  box-shadow: 0 0 22px #ff263c4f;
+}
+
+.notification-dialog .close {
+  top: 12px;
+  right: 12px;
+  padding: 9px;
+  border: 1px solid #435063;
+  border-radius: 10px;
+  background: #151c28;
+}
+
+.notification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid #2f4255;
+  border-radius: 12px;
+  background: #111c28;
+  overflow-wrap: anywhere;
+}
+
+.notification-item[data-tone="warning"] {
+  border-color: #8c2d3a;
+  background: linear-gradient(105deg, #36131d, #111c28 78%);
+  box-shadow: inset 3px 0 var(--notification-red);
+}
+.notification-item > svg { flex: none; color: #ff5968; margin-top: 2px; }
+.notification-item h3 { margin: 0 0 5px; font-size: 16px; }
+.notification-item p { margin: 0; color: #bac8d9; }
+
+.notification-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin-bottom: 7px;
+  color: #f5bbc2;
+  font-size: 13px;
+}
+
+.notification-count strong {
+  color: #ff6574;
+  font-size: 27px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.notification-dialog .primary {
+  display: block;
+  margin: 17px 0 0 auto;
+  min-height: 42px;
+  padding-inline: 18px;
+  border: 1px solid #ff5968;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #db1831, #b20d25);
+  color: #fff;
+  box-shadow: 0 5px 18px #f0193a42;
+}
+
+.notification-dialog .primary:hover {
+  background: linear-gradient(135deg, #d9142d, #c3132c);
+  box-shadow: 0 5px 22px #f0193a65;
+}

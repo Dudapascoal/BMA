@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1016">
+<meta name="description" content="BMA — Gestão de estoque industrial, materiais críticos e slow moving.">
+<title>BMA | Gestão de Materiais</title>
+<script>
+if (location.protocol === 'file:') {
+  const preview = location.pathname.endsWith('/dist/index.html')
+    ? '../abrir.html'
+    : './abrir.html';
+  location.replace(new URL(preview, location.href));
+}
+</script>
+</head>
+<body>
+<div id="root"><main><h1>BMA</h1><p>Inicializando o painel...</p><a href="http://127.0.0.1:4175/#dashboard">Abrir pelo servidor local</a></main></div>
+<script type="module" src="./src/main.jsx"></script>
+</body>
+</html>

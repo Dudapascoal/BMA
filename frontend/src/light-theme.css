@@ -1,0 +1,235 @@
+:root[data-theme="light"] {
+  color-scheme: light;
+  --light-bg: #eff2f6;
+  --light-panel: #ffffff;
+  --light-subtle: #f5f7fa;
+  --light-tint: #fbecef;
+  --light-hover: #e8eef6;
+  --light-border: #d8e0ea;
+  --light-ink: #182435;
+  --light-muted: #485b72;
+  --light-accent: #a21d3c;
+  --text: var(--light-ink);
+  --muted: var(--light-muted);
+  --panel: var(--light-panel);
+  --line: var(--light-border);
+  --filter: var(--light-subtle);
+}
+
+[data-theme="light"] body,
+[data-theme="light"] .boot,
+[data-theme="light"] .dashboard-shell {
+  color: var(--light-ink);
+  background: radial-gradient(ellipse at 90% 0%, #fae9ee 0%, transparent 40%), var(--light-bg);
+}
+
+[data-theme="light"] .reference-sidebar {
+  background: radial-gradient(ellipse at 100% 90%, #f9e3e9, transparent 65%), var(--light-panel);
+  border-right: 1px solid var(--light-border);
+}
+[data-theme="light"] .reference-sidebar::before {
+  background: url('/dashboard/gear.png') left center / 201px 217px no-repeat;
+  filter: invert(1) hue-rotate(180deg) saturate(1.55) brightness(.95);
+  mix-blend-mode: multiply;
+  mask-image: radial-gradient(ellipse at 13% 53%, #000 34%, transparent 83%);
+}
+[data-theme="light"] .reference-sidebar nav button:not(.active),
+[data-theme="light"] .reference-sidebar .reference-brand { color: var(--light-muted); }
+[data-theme="light"] .reference-sidebar nav button:not(.active):is(:hover, :focus-visible) {
+  color: var(--light-accent);
+  background-color: var(--light-tint);
+}
+[data-theme="light"] .reference-sidebar :is(.logout, .reference-brand strong) { color: var(--light-accent); }
+[data-theme="light"] .reference-sidebar .logout { background: var(--light-tint); }
+
+[data-theme="light"] .dashboard-shell .topbar {
+  background: linear-gradient(100deg, #fff, #fcf1f4 75%, #fff);
+  border-bottom: 1px solid var(--light-border);
+}
+[data-theme="light"] .dashboard-shell :is(.search, .profile-initials, .account) { border-color: var(--light-border); }
+[data-theme="light"] .dashboard-shell .search { background: var(--light-subtle); color: var(--light-muted); }
+[data-theme="light"] .dashboard-shell :is(.search input, .account, .icon-button, .profile-initials) { color: var(--light-ink); }
+[data-theme="light"] .dashboard-shell .search input::placeholder,
+[data-theme="light"] .dashboard-shell .profile-copy small { color: var(--light-muted); }
+[data-theme="light"] :is(.dashboard-shell, .boot, .access-intro) h1 { background: none; color: var(--light-ink); }
+
+[data-theme="light"] .dashboard-shell .workspace :is(.panel, .card-metric) {
+  background: var(--light-panel);
+  border-color: var(--light-border);
+}
+[data-theme="light"] .dashboard-shell .workspace .overview-page .card-metric {
+  background: #fbf8f4;
+  border-color: #e5dcd8;
+}
+
+[data-theme="light"] .overview-page .card-metric .metric-icon {
+  color: #76243d;
+  background: #f3e4e8;
+  border-color: #e7cbd3;
+}
+
+[data-theme="light"] .dashboard-shell .workspace :is(h1, h2, h3, .card-metric strong, .breadcrumb b) { color: var(--light-ink); }
+[data-theme="light"] .dashboard-shell .workspace :is(.heading p, .breadcrumb, .table-title p, .card-metric small, .card-metric p,
+  .overview-empty, .overview-categories li, .overview-panel header p, .selection-note, .empty, .materials-footer, .pager) {
+  color: var(--light-muted);
+}
+
+[data-theme="light"] .dashboard-shell .workspace :is(.materials-filters, .figma-filters, .overview-slow-value, .overview-slow-stat, .admin-preferences, .bar-chart .gridlines) {
+  background: var(--light-subtle);
+  border-color: var(--light-border);
+}
+[data-theme="light"] .dashboard-shell .workspace .overview-slow :is(.overview-slow-value, .overview-slow-stat) {
+  border-left-color: #637892;
+}
+
+[data-theme="light"] .dashboard-shell .workspace :is(.materials-filter, .materials-search, .period-select, .period-select select, .stock-tools select,
+  .admin-search, .admin-toolbar select, .plan-search, .plan-filters select, .row-action, .admin-edit, .plan-edit,
+  .admin-fields label > span, .admin-fields input, .admin-fields select, .admin-preferences-grid > label > span,
+  .admin-preferences-grid select, .inline-search, .filter-select, .pager button, .materials-pages button:not([aria-current="page"])) {
+  background: var(--light-panel);
+  border-color: var(--light-border);
+  color: var(--light-ink);
+}
+[data-theme="light"] .dashboard-shell .workspace :is(.materials-filter select, .materials-filter option, .materials-search input, .materials-search input::placeholder) {
+  background: var(--light-panel);
+  color: var(--light-muted);
+}
+[data-theme="light"] .dashboard-shell .workspace :is(.materials-sort, .materials-row-action):hover { color: var(--light-accent); }
+
+[data-theme="light"] .reference-filters label > span,
+[data-theme="light"] .reference-filters label > div { color: var(--light-muted); }
+
+[data-theme="light"] .reference-filters label > div {
+  background: var(--light-panel);
+  border-color: var(--light-border);
+}
+
+[data-theme="light"] .reference-filters select { color: var(--light-ink); }
+[data-theme="light"] .reference-filters select option {
+  background: var(--light-panel);
+  color: var(--light-ink);
+}
+
+[data-theme="light"] .reference-filters label > div:focus-within { border-color: var(--light-accent); }
+[data-theme="light"] .reference-filters > .text-button { color: var(--light-accent); }
+
+[data-theme="light"] .dashboard-shell .workspace .table-responsive { border-color: var(--light-border); }
+[data-theme="light"] .dashboard-shell .workspace table :is(th, td) {
+  color: var(--light-ink);
+  border-color: var(--light-border);
+}
+[data-theme="light"] .dashboard-shell .workspace table th { background: #eaf0f7; color: #344966; }
+[data-theme="light"] .dashboard-shell .workspace table tbody tr:nth-child(even) { background: #f6f8fb; }
+[data-theme="light"] .dashboard-shell .workspace table tbody tr:is(:hover, :focus-within) { background: var(--light-hover); }
+[data-theme="light"] .dashboard-shell .workspace :is(.stock-status-tag, .stock-category-tag) {
+  --entry-chip-ink: #344966;
+  --entry-chip-border: #c1cede;
+  --entry-chip-fill: #edf2f8;
+}
+[data-theme="light"] .dashboard-shell .workspace .stock-category-tag[data-category="componente"],
+[data-theme="light"] .dashboard-shell .workspace .stock-status-tag:is([data-status="Em estoque"], [data-status="Concluído"]) {
+  --entry-chip-ink: #17604e;
+  --entry-chip-border: #a4d7c7;
+  --entry-chip-fill: #e5f6f0;
+}
+[data-theme="light"] .dashboard-shell .workspace .stock-category-tag[data-category="materia-prima"] {
+  --entry-chip-ink: #235686;
+  --entry-chip-border: #adcfee;
+  --entry-chip-fill: #e9f3fe;
+}
+[data-theme="light"] .dashboard-shell .workspace .stock-category-tag[data-category="embalagem"] {
+  --entry-chip-ink: #633a85;
+  --entry-chip-border: #dbbfe9;
+  --entry-chip-fill: #f4eafa;
+}
+[data-theme="light"] .dashboard-shell .workspace .stock-category-tag[data-category="mro"],
+[data-theme="light"] .dashboard-shell .workspace .stock-status-tag:is([data-status="Estoque baixo"], [data-status="Pendente"]) {
+  --entry-chip-ink: #74470e;
+  --entry-chip-border: #e8ce9f;
+  --entry-chip-fill: #fff4df;
+}
+[data-theme="light"] .dashboard-shell .workspace .stock-status-tag:is([data-status="Sem estoque"], [data-status="Sem plano"]) {
+  --entry-chip-ink: #98243f;
+  --entry-chip-border: #e5aeb9;
+  --entry-chip-fill: #fcebf0;
+}
+[data-theme="light"] .dashboard-shell .workspace :is(.dashboard-table .days, .overview-link svg, .overview-slow-link svg) { color: var(--light-accent); }
+[data-theme="light"] .dashboard-shell .workspace :is(.row-action img, .period-select img) { filter: brightness(.35); }
+
+[data-theme="light"] .dashboard-shell .workspace :is(.overview-categories strong, .overview-slow strong, .donut strong) { color: var(--light-ink); }
+[data-theme="light"] .dashboard-shell .workspace :is(.overview-slow-stat > span, .overview-slow-value > div > span, .axis, .legend, .legend .chart-legend-description, .donut small, .bar-slot small) { color: var(--light-muted); }
+[data-theme="light"] .dashboard-shell .workspace :is(.overview-track, .pending-table-cell) { background: #dce5f0; }
+[data-theme="light"] .dashboard-shell .workspace :is(.donut > div, .overview-slow .overview-icon) { background: var(--light-panel); }
+[data-theme="light"] .dashboard-shell .workspace :is(.overview-slow-link, .overview-materials .overview-link) {
+  background: var(--light-subtle);
+  color: var(--light-accent);
+  border-color: var(--light-border);
+}
+[data-theme="light"] .dashboard-shell .workspace .overview-entry-quantity,
+[data-theme="light"] .dashboard-shell .workspace .overview-slow-value > .overview-icon { color: #17724f; }
+
+[data-theme="light"] :is(.dashboard-shell, .access-screen, dialog, .boot) .secondary {
+  background: var(--light-panel);
+  color: var(--light-ink);
+  border-color: var(--light-border);
+}
+[data-theme="light"] :is(.dashboard-shell, .access-screen, dialog, .boot) .secondary:hover:not(:disabled) { background: var(--light-hover); }
+[data-theme="light"] .text-button { color: var(--light-accent); }
+[data-theme="light"] #toast {
+  background: #fff5f7;
+  color: #7c2138;
+  border-color: #e7b6c4;
+  box-shadow: 0 10px 30px #4926371f;
+}
+[data-theme="light"] :is(dialog, .chart-tooltip) { background: var(--light-panel); color: var(--light-ink); border-color: var(--light-border); }
+[data-theme="light"] .chart-tooltip :is(svg, span) { color: var(--light-muted); }
+[data-theme="light"] dialog::backdrop { background: #18243566; }
+[data-theme="light"] dialog .close { color: var(--light-muted); background: var(--light-subtle); border-color: var(--light-border); }
+[data-theme="light"] dialog :is(input:not([type="checkbox"]), select, textarea, .notification-item, .detail-field) {
+  color: var(--light-ink);
+  border-color: var(--light-border);
+  background: var(--light-subtle);
+}
+[data-theme="light"] dialog :is(label, small, .notification-item p) { color: var(--light-muted); }
+[data-theme="light"] dialog :is(.notification-count, .notification-count strong, .notification-item > svg) { color: var(--light-accent); }
+[data-theme="light"] .data-progress-card { color: var(--light-ink); background: #fff7f9; box-shadow: 0 12px 24px #35486222; }
+[data-theme="light"] :is(.workspace, .access-screen)::after { background: #f6f8fb55; }
+
+[data-theme="light"] .admin-page {
+  --admin-edge: var(--light-border);
+  --admin-muted: var(--light-muted);
+  --admin-text: var(--light-ink);
+}
+[data-theme="light"] .action-plans { --plan-edge: var(--light-border); --plan-muted: var(--light-muted); }
+[data-theme="light"] .settings-page {
+  --settings-card: var(--light-panel);
+  --settings-field: var(--light-subtle);
+  --settings-accent: var(--light-accent);
+  --settings-accent-fill: var(--light-tint);
+  --settings-accent-edge: #d89aaa;
+  --settings-hover: var(--light-hover);
+}
+[data-theme="light"] .dashboard-shell .settings-page .admin-hero {
+  background: radial-gradient(ellipse at right bottom, #f3ccda, transparent 65%), #fff;
+  border-color: #e7c4d0;
+}
+[data-theme="light"] .settings-page :is(.admin-hero p, .admin-panel-heading p, .admin-fields label, .admin-preferences-grid > label, .admin-switch) {
+  color: var(--light-muted);
+}
+[data-theme="light"] .settings-page .admin-settings-nav button:not([aria-current="true"]) { color: var(--light-ink); }
+[data-theme="light"] .settings-page .admin-hero-icon { background: var(--light-tint); color: var(--light-accent); border-color: #dfa8b8; }
+[data-theme="light"] .admin-switch input:not(:checked) { background: #687c95; border-color: #687c95; }
+
+[data-theme="light"] .access-screen,
+[data-theme="light"] .access-area { color: var(--light-ink); background: radial-gradient(ellipse at top right, #f7dce6, transparent 55%), var(--light-bg); }
+[data-theme="light"] .access-panel { background: var(--light-panel); border-color: var(--light-border); box-shadow: 0 18px 48px #293e5d17; }
+[data-theme="light"] .access-panel :is(p, label, small, .access-remember, .password-input button),
+[data-theme="light"] .access-back { color: var(--light-muted); }
+[data-theme="light"] .access-panel :is(.access-login, .user-form) input:not([type="checkbox"]),
+[data-theme="light"] .access-panel .access-modes {
+  background: var(--light-subtle);
+  color: var(--light-ink);
+  border-color: var(--light-border);
+}
+[data-theme="light"] .access-modes button { color: var(--light-muted); }
+[data-theme="light"] .access-modes button[aria-pressed="true"] { color: var(--light-accent); background: var(--light-tint); }

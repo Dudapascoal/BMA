@@ -1,0 +1,73 @@
+.stock-category-tag,
+.stock-status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  --entry-chip-ink: #c4d3e5;
+  --entry-chip-border: #42536a;
+  --entry-chip-fill: #1b2939;
+  padding: 4px 9px;
+  border: 1px solid var(--entry-chip-border);
+  border-radius: 999px;
+  background: var(--entry-chip-fill);
+  color: var(--entry-chip-ink);
+  font-size: 12px;
+}
+
+.stock-category-tag::before,
+.stock-status-tag::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.stock-category-tag[data-category="componente"] {
+  --entry-chip-ink: #9de5d8;
+  --entry-chip-border: #356258;
+  --entry-chip-fill: #14312f;
+}
+
+.stock-category-tag[data-category="mro"] {
+  --entry-chip-ink: #f7cf92;
+  --entry-chip-border: #6a5433;
+  --entry-chip-fill: #322918;
+}
+
+.stock-category-tag[data-category="materia-prima"] {
+  --entry-chip-ink: #a9d1ff;
+  --entry-chip-border: #36597b;
+  --entry-chip-fill: #172d43;
+}
+
+.stock-category-tag[data-category="embalagem"] {
+  --entry-chip-ink: #e4c4ff;
+  --entry-chip-border: #664b7b;
+  --entry-chip-fill: #301f40;
+}
+
+.stock-status-tag:is([data-status="Em estoque"], [data-status="Concluído"]) {
+  --entry-chip-ink: #82e6ad;
+  --entry-chip-border: #316447;
+  --entry-chip-fill: #163827;
+}
+
+.stock-status-tag:is([data-status="Estoque baixo"], [data-status="Pendente"]) {
+  --entry-chip-ink: #f7cf92;
+  --entry-chip-border: #6a5433;
+  --entry-chip-fill: #322918;
+}
+
+.stock-status-tag[data-status="Sem estoque"] {
+  --entry-chip-ink: #ff9ca7;
+  --entry-chip-border: #783844;
+  --entry-chip-fill: #3d202a;
+}
+
+.stock-status-tag[data-status="Em andamento"] {
+  --entry-chip-ink: #a9d1ff;
+  --entry-chip-border: #36597b;
+  --entry-chip-fill: #172d43;
+}
