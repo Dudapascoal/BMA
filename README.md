@@ -1,10 +1,10 @@
-# BMA · Gestão de Materiais
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f40034c3-820b-4ace-86aa-e6e1e82b52b6" /># BMA · Gestão de Materiais
 
 O Dashboard segue a referência visual enviada, com fonte Google Sans local, menu escuro, cartões, gráficos e tabela compacta. O seletor de ano filtra os registros e os gráficos pela data do registro. O gráfico Situação dos Itens mostra a classificação de giro disponível na API; percentuais de evolução não são exibidos sem uma comparação calculada da base.
 
 ## Abrir o painel
 
-Extraia o ZIP e execute **Iniciar-BMA.cmd** no Windows. O iniciador abre o painel em http://127.0.0.1:4175/#dashboard e inicia a API ampliada local na porta 8082. São necessários Java 17+ e Node.js 22.12+.
+Extraia o ZIP e execute **Iniciar-BMA.cmd** no Windows. O iniciador abre o painel em http://3.209.142.173 e inicia a API ampliada local na porta 8082. São necessários Java 17+ e Node.js 22.12+.
 
 A conexão com a base usa as variáveis SPRING_DATASOURCE_URL, SPRING_DATASOURCE_USERNAME, SPRING_DATASOURCE_PASSWORD e BMA_JWT_SECRET. Se você já possui o bma-api.zip original, pode colocá-lo na raiz extraída ou na Área de Trabalho para o iniciador ler a configuração. Para acesso administrativo, configure BMA_ADMIN_IDS com os IDs autorizados, separados por vírgulas.
 
